@@ -8,7 +8,7 @@ The toolbox mark is vector-traced from the selected design: outward-facing wrenc
 | --- | --- |
 | [logo.svg](logo.svg) | Primary monochrome mark, #171717 |
 | [logo-white.svg](logo-white.svg) | Dark backgrounds |
-| [logo-blue.svg](logo-blue.svg) | Accent mark, #2563EB |
+| [logo-blue.svg](logo-blue.svg) | Accent mark, #4A80A6 |
 | [favicon.svg](favicon.svg) | Light/dark adaptive vector favicon |
 | [favicon/favicon.ico](favicon/favicon.ico) | 16/32/48 px multi-image ICO (PNG frames) |
 | [png/](png/) | Transparent PNG exports: black 16/32/48/64/128/256/512 px; white and blue 128/512 px |
@@ -23,4 +23,4 @@ The toolbox mark is vector-traced from the selected design: outward-facing wrenc
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
 ```
 
-Use the SVG master for new exports. Preserve its aspect ratio. The maskable mark is scaled to 65% of the standard viewBox, within the central safe circle. The blue app backgrounds are opaque. Use the white PNG on dark surfaces. Individual project Pages sites can use absolute URLs pointing to the organization site or copy assets locally for offline use. The manifest snippet is not a complete app manifest.
+Use the SVG master for new exports. Preserve its aspect ratio. The Nordic Blue brand color is #4A80A6. Standard app icons use a 108% centered mark scale (roughly 5–7% canvas padding per edge). Maskable icons use 78% scale to stay within the central 40%-radius safe circle. App backgrounds are opaque. Use the white PNG on dark surfaces. Individual project Pages sites can use absolute URLs pointing to the organization site or copy assets locally for offline use. The manifest snippet is not a complete app manifest.
